@@ -24,6 +24,7 @@ const Layout = ({ children }) => {
               <li><Link to="/Foro" className="hover:text-orange-600">Foro</Link></li>
               <li><Link to="/Testimonios" className="hover:text-orange-600">Testimonios</Link></li>
               <li><Link to="/Contactanos" className="hover:text-orange-600">Contáctanos</Link></li>
+              <li><Link to="/dashboard" className="hover:text-orange-600">Dashboard</Link></li>
             </ul>
           </nav>
         </div>

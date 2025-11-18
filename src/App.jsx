@@ -6,7 +6,7 @@ import MisionVision from "../src/pages/MisionVision.jsx";
 import Testimonios from "../src/pages/Testimonios.jsx";
 import Foro from "../src/pages/Foro.jsx";
 import Contactanos from "../src/pages/Contactanos.jsx";
-
+import Dashboard from "../src/pages/Dashboard.jsx";
 function App() {
   return ( 
     <Router>
@@ -18,6 +18,7 @@ function App() {
           <Route path="/testimonios" element={<Testimonios />} />
           <Route path="/foro" element={<Foro />} />
           <Route path="/contactanos" element={<Contactanos />} />
+          <Route path="/dashboard" element={<Dashboard />} />
         </Routes>
       </Layout>
     </Router>
